@@ -1,0 +1,18 @@
+.listings-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.listing-topics-inline {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  margin-top: 0.125rem;
+}
+
+.table-actions {
+  display: flex;
+  gap: 0.25rem;
+}

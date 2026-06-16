@@ -1,0 +1,29 @@
+.admin-quick-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.quick-link {
+  padding: 1.25rem;
+  transition: box-shadow 0.2s, transform 0.2s;
+  color: inherit;
+}
+
+.quick-link:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.quick-link h3 {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  margin-bottom: 0.375rem;
+  color: var(--color-primary);
+}
+
+.quick-link p {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin: 0;
+}

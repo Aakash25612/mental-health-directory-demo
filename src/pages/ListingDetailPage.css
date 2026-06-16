@@ -1,0 +1,147 @@
+.detail-page {
+  padding: 2rem 1.5rem 4rem;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: 0.9375rem;
+  margin-bottom: 1.5rem;
+  color: var(--color-text-muted);
+}
+
+.back-link:hover {
+  color: var(--color-primary);
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.detail-main {
+  padding: 2rem;
+}
+
+.detail-header {
+  display: flex;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.detail-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.detail-main h1 {
+  font-size: 1.75rem;
+  margin-bottom: 0.25rem;
+}
+
+.detail-title {
+  color: var(--color-text-muted);
+  margin: 0 0 0.75rem;
+}
+
+.detail-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.detail-stats span {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.detail-stats span:first-child {
+  color: var(--color-warning);
+}
+
+.detail-section {
+  margin-bottom: 1.75rem;
+}
+
+.detail-section h2 {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.detail-section p {
+  color: var(--color-text-muted);
+  margin: 0;
+  line-height: 1.7;
+}
+
+.detail-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.detail-sidebar {
+  padding: 1.5rem;
+  position: sticky;
+  top: 80px;
+}
+
+.detail-sidebar h3 {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.detail-info-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+}
+
+.detail-info-list li {
+  display: grid;
+  grid-template-columns: 18px 1fr auto;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.625rem 0;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 0.875rem;
+}
+
+.detail-info-list li span {
+  color: var(--color-text-muted);
+}
+
+.detail-note {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  text-align: center;
+  margin: 1rem 0 0;
+}
+
+@media (max-width: 768px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-sidebar {
+    position: static;
+  }
+}
